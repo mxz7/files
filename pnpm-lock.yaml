@@ -79,14 +79,14 @@ importers:
         specifier: ^1.0.1
         version: 1.0.1(svelte@5.57.3)
       prettier:
-        specifier: ^3.5.3
-        version: 3.5.3
+        specifier: ^3.10.1
+        version: 3.10.1
       prettier-plugin-svelte:
         specifier: ^4.1.1
-        version: 4.1.1(prettier@3.5.3)(svelte@5.57.3)
+        version: 4.1.1(prettier@3.10.1)(svelte@5.57.3)
       prettier-plugin-tailwindcss:
         specifier: ^0.6.14
-        version: 0.6.14(prettier-plugin-svelte@4.1.1(prettier@3.5.3)(svelte@5.57.3))(prettier@3.5.3)
+        version: 0.6.14(prettier-plugin-svelte@4.1.1(prettier@3.10.1)(svelte@5.57.3))(prettier@3.10.1)
       svelte:
         specifier: ^5.57.3
         version: 5.57.3
@@ -2098,8 +2098,8 @@ packages:
       prettier-plugin-svelte:
         optional: true
 
-  prettier@3.5.3:
-    resolution: {integrity: sha512-QQtaxnoDJeAkDvDKWCLiwIXkTgRhwYDEQCghU9Z6q03iyek/rxRh/2lC3HB7P8sWT2xC/y5JDctPLBIGzHKbhw==}
+  prettier@3.10.1:
+    resolution: {integrity: sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -4199,18 +4199,18 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.2.2
 
-  prettier-plugin-svelte@4.1.1(prettier@3.5.3)(svelte@5.57.3):
+  prettier-plugin-svelte@4.1.1(prettier@3.10.1)(svelte@5.57.3):
     dependencies:
-      prettier: 3.5.3
+      prettier: 3.10.1
       svelte: 5.57.3
 
-  prettier-plugin-tailwindcss@0.6.14(prettier-plugin-svelte@4.1.1(prettier@3.5.3)(svelte@5.57.3))(prettier@3.5.3):
+  prettier-plugin-tailwindcss@0.6.14(prettier-plugin-svelte@4.1.1(prettier@3.10.1)(svelte@5.57.3))(prettier@3.10.1):
     dependencies:
-      prettier: 3.5.3
+      prettier: 3.10.1
     optionalDependencies:
-      prettier-plugin-svelte: 4.1.1(prettier@3.5.3)(svelte@5.57.3)
+      prettier-plugin-svelte: 4.1.1(prettier@3.10.1)(svelte@5.57.3)
 
-  prettier@3.5.3: {}
+  prettier@3.10.1: {}
 
   process-warning@5.1.0: {}
 
